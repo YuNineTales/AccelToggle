@@ -36,6 +36,8 @@ cat > "$APP/Contents/Info.plist" <<EOF
     <key>CFBundleVersion</key>           <string>$VERSION</string>
     <key>LSMinimumSystemVersion</key>    <string>$MIN_MACOS</string>
     <key>LSUIElement</key>               <true/>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Sidecar 연결 중 OTT 사이트에 접속했는지 확인하기 위해 브라우저의 현재 탭 주소를 읽습니다.</string>
 </dict>
 </plist>
 EOF
